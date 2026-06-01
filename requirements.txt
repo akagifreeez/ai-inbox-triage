@@ -1,0 +1,4 @@
+# The offline mock backend (default) has ZERO dependencies — just run it.
+# The line below is only needed for --real (live Claude API) mode:
+#   pip install -r requirements.txt
+anthropic>=0.40.0
